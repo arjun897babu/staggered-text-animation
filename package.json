@@ -2,6 +2,7 @@
   "name": "staggered-effect",
   "private": true,
   "version": "0.0.0",
+  "homepage": "https://arjun897babu.github.io/staggered-text-animation",
   "type": "module",
   "scripts": {
     "dev": "vite",
